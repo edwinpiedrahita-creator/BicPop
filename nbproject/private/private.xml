@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/edwin/OneDrive/Documentos/NetBeansProjects/BicPop/src/modelo/Bicicleta.java</file>
+            <file>file:/C:/Users/edwin/OneDrive/Documentos/NetBeansProjects/BicPop/src/modelo/BicicletaMecanica.java</file>
+            <file>file:/C:/Users/edwin/OneDrive/Documentos/NetBeansProjects/BicPop/src/vista/BicPop.java</file>
+            <file>file:/C:/Users/edwin/OneDrive/Documentos/NetBeansProjects/BicPop/src/estados/Reservada.java</file>
+            <file>file:/C:/Users/edwin/OneDrive/Documentos/NetBeansProjects/BicPop/src/pagos/PagoEfectivo.java</file>
+            <file>file:/C:/Users/edwin/OneDrive/Documentos/NetBeansProjects/BicPop/src/estados/EnMantenimiento.java</file>
+            <file>file:/C:/Users/edwin/OneDrive/Documentos/NetBeansProjects/BicPop/src/modelo/TipoBicicleta.java</file>
+            <file>file:/C:/Users/edwin/OneDrive/Documentos/NetBeansProjects/BicPop/src/pagos/ProcesadorDePagos.java</file>
+            <file>file:/C:/Users/edwin/OneDrive/Documentos/NetBeansProjects/BicPop/src/pagos/PagoTarjeta.java</file>
+            <file>file:/C:/Users/edwin/OneDrive/Documentos/NetBeansProjects/BicPop/src/modelo/BicicletaElectrica.java</file>
+            <file>file:/C:/Users/edwin/OneDrive/Documentos/NetBeansProjects/BicPop/src/pagos/MetodoPago.java</file>
+            <file>file:/C:/Users/edwin/OneDrive/Documentos/NetBeansProjects/BicPop/src/estados/EstadoBicicleta.java</file>
+            <file>file:/C:/Users/edwin/OneDrive/Documentos/NetBeansProjects/BicPop/src/estados/Disponible.java</file>
+            <file>file:/C:/Users/edwin/OneDrive/Documentos/NetBeansProjects/BicPop/src/estados/EnUso.java</file>
+            <file>file:/C:/Users/edwin/OneDrive/Documentos/NetBeansProjects/BicPop/src/modelo/BicicletaFactory.java</file>
+            <file>file:/C:/Users/edwin/OneDrive/Documentos/NetBeansProjects/BicPop/src/pagos/PagoTransferencia.java</file>
+        </group>
+    </open-files>
+</project-private>
